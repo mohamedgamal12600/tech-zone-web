@@ -222,7 +222,7 @@ const drawer = () => {
 };
 
 // Footer
-const footer = () => `<footer><div class="w"><div class="fg"><div><b>TechZone</b>Gaming and electronics demo store.</div><div><b>Shop</b>${cats.map(c => `<a href="#/" data-act="cat" data-v="${c}">${c}</a>`).join('')}</div><div class="brands"><b>Brands</b>${Object.entries(brandLinks).map(([b, u]) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${b}</a>`).join('')}</div></div><div class="cp">Store design based on the free Electronics E-Commerce App UI by Heba Zatar (personal use). Demo project: no real orders or payments.</div></div></footer>`;
+const footer = () => `<footer><div class="w"><div class="fg"><div class="about"><b>About</b>TechZone is a demo electronics storefront I built with plain HTML, CSS and JavaScript: 35 products across six categories, with search, saved items and a cart that stays put when you reload. Checkout is a demo, so no orders or payments are taken.</div><div><b>Shop</b>${cats.map(c => `<a href="#/" data-act="cat" data-v="${c}">${c}</a>`).join('')}</div><div class="brands"><b>Brands</b>${Object.entries(brandLinks).map(([b, u]) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${b}</a>`).join('')}</div></div><div class="cp">Store design based on the free Electronics E-Commerce App UI by Heba Zatar (personal use). Demo project: no real orders or payments.</div></div></footer>`;
 
 // Render
 function render() {
