@@ -513,6 +513,11 @@ footer {
   font-size: 13px;
 }
 
+.fg .about {
+  max-width: 340px;
+  line-height: 1.6;
+}
+
 .fg {
   display: flex;
   flex-wrap: wrap;
